@@ -1,6 +1,8 @@
 # Rocky Linux 9.1
 
-### Known fail with released 5.6.1
+STATE = working
+
+### Known fail with release 5.6.1
 
 Root cause = important change: dma-buf-map.h is changed to iosys-map.h
 source: https://rpa.st/CPLA#1L53
