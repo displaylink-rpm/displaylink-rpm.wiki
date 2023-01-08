@@ -41,5 +41,20 @@ When using multiple usb screens it may be required to modify /usr/lib/systemd/sy
     WorkingDirectory=/usr/libexec/displaylink  
     RestartSec=5  
 
+### with SECUREBOOT
+
+from /var/lib/dkms/evdi/<version>/source/
+enter any password when it is requested during the process, repeat it once, enter it again at reboot to enroll the key
+
+#### MUST BE RUN AFTER EVERY KERNEL UPGRADE
+
+openssl req -new -x509 -newkey rsa:2048 -keyout MOK.priv -outform DER -out MOK.der -nodes -days 36500 -subj "/CN=Displaylink/"  
+mokutil --import MOK.der  
+modinfo -n evdi /lib/modules/$(uname -r)/extra/evdi.ko.xz  
+unxz $(modinfo -n evdi)  
+/usr/src/kernels/$(uname -r)/scripts/sign-file sha256 ./MOK.priv ./MOK.der /lib/modules/$(uname -r)/extra/evdi.ko  
+xz -f /lib/modules/$(uname -r)/extra/evdi.ko  
+  
+reboot
 
 
