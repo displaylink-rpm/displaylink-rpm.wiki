@@ -4,10 +4,10 @@ STATE = working
 
 ### Known fail with release 5.6.1
 
-Root cause = important change: dma-buf-map.h is changed to iosys-map.h
-source: https://rpa.st/CPLA#1L53
-
-Solution is https://rpa.st/BUCQ a modified version of evdi_gem.c
+Root cause = important change: dma-buf-map.h is changed to iosys-map.h  
+source: https://rpa.st/CPLA#1L53  
+  
+Solution is https://rpa.st/BUCQ a modified version of evdi_gem.c  
 
 ### Multiple USB screens
 
