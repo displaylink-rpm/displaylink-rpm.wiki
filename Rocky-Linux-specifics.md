@@ -11,7 +11,7 @@ Solution is https://rpa.st/BUCQ a modified version of evdi_gem.c
 
 ### Multiple USB screens
 
-When using multiple usb screens it may be required to modify /usr/lib/systemd/system/displaylink-driver.service to read as per below
+When using multiple usb screens it may be required to modify /usr/lib/systemd/system/displaylink-driver.service to read as per below, appending `initial_device_count:1` to `modprobe evdi`
 
     [Unit]  
     Description=DisplayLink Driver Service  
