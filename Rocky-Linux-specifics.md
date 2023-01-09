@@ -7,7 +7,7 @@ STATE = working
 Root cause = important change: dma-buf-map.h is changed to iosys-map.h  
 source: hhttps://github.com/displaylink-rpm/displaylink-rpm/issues/232#issuecomment-1374946146 
   
-Solution is https://rpa.st/BUCQ a modified version of evdi_gem.c  
+Solution is https://github.com/displaylink-rpm/displaylink-rpm/issues/232#issuecomment-1374946146 a modified version of evdi_gem.c  
 
 ### Multiple USB screens
 
