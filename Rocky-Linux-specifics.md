@@ -5,7 +5,7 @@ STATE = working
 ### Known fail with release 5.6.1
 
 Root cause = important change: dma-buf-map.h is changed to iosys-map.h  
-source: hhttps://github.com/displaylink-rpm/displaylink-rpm/issues/232#issuecomment-1374946146 
+source: https://lore.kernel.org/lkml/aa1312fc-197b-c1ab-6a18-369d49c1e8f8@xs4all.nl/t/
   
 Solution is https://github.com/displaylink-rpm/displaylink-rpm/issues/232#issuecomment-1374946146 a modified version of evdi_gem.c  
 
